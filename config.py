@@ -1,0 +1,9 @@
+DOMAIN = "xfmity.cam"
+SUBDOMAIN = "admin"
+EMAIL = "admin@xfmity.cam"
+
+SERVER_IP = "164.92.117.79"
+
+NAMECHEAP_API_USER = ""
+NAMECHEAP_API_KEY = ""
+NAMECHEAP_USERNAME = ""
